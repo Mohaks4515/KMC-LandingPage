@@ -5,7 +5,7 @@ dotenv.config();
 const parseOrigins = (val) =>
   (val || 'http://localhost:5173')
     .split(',')
-    .map((s) => s.trim())
+    .map((s) => s.trim().replace(/\/+$/, ''))
     .filter(Boolean);
 
 export const env = {

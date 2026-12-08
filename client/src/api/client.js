@@ -1,6 +1,13 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+function resolveApiBaseUrl(rawUrl) {
+  if (!rawUrl) return '/api';
+  const cleaned = String(rawUrl).trim().replace(/\/+$/, '');
+  if (!cleaned) return '/api';
+  return cleaned.endsWith('/api') ? cleaned : `${cleaned}/api`;
+}
+
+const API_BASE_URL = resolveApiBaseUrl(import.meta.env.VITE_API_URL);
 
 export const TOKEN_STORAGE_KEY = 'kmc_crm_token';
 
