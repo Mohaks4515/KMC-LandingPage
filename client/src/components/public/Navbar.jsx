@@ -64,7 +64,7 @@ export function Navbar() {
       }`}
     >
       {content.announcementBanner?.isActive && (
-        <div className="bg-[#05121B] px-4 py-2 text-center text-xs font-medium text-white">
+        <div className="bg-[#05121B] px-3 py-2 text-center text-[11px] font-medium text-white sm:px-4 sm:text-xs">
           <div className="container-shell flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
             <span className="inline-flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-gold animate-pulse" />
@@ -156,14 +156,23 @@ export function Navbar() {
           </button>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setMobileOpen((p) => !p)}
-          className="inline-flex items-center justify-center rounded-xl border border-slate-200 p-2 text-navy lg:hidden"
-          aria-label="Toggle navigation menu"
-        >
-          {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        <div className="flex items-center gap-2 lg:hidden">
+          <button
+            type="button"
+            onClick={() => openCounsellingModal({ source: 'Tablet Header CTA' })}
+            className="hidden btn-primary px-3.5 py-2 text-xs sm:inline-flex"
+          >
+            Book Counselling
+          </button>
+          <button
+            type="button"
+            onClick={() => setMobileOpen((p) => !p)}
+            className="inline-flex items-center justify-center rounded-xl border border-slate-200 p-2 text-navy"
+            aria-label="Toggle navigation menu"
+          >
+            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </div>
 
       {mobileOpen && (

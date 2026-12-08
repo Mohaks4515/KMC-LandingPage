@@ -34,7 +34,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-slate-800 bg-[#070b1a] text-slate-300">
-      <div className="container-shell py-14">
+      <div className="container-shell pt-14 pb-24 lg:py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
             <a

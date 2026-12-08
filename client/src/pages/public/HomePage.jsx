@@ -342,7 +342,7 @@ export default function HomePage() {
                   2026–27 Global Medical Admissions · {content.companyName}
                 </div>
 
-                <h1 className="mt-5 font-display text-4xl font-extrabold leading-[1.07] tracking-tight text-navy sm:text-5xl lg:text-[54px]">
+                <h1 className="mt-5 font-display text-[32px] font-extrabold leading-[1.1] tracking-tight text-navy sm:text-5xl lg:text-[54px]">
                   Your Dream of Becoming a Doctor{' '}
                   <span className="relative inline-block text-royal">
                     Starts Here.
@@ -387,11 +387,11 @@ export default function HomePage() {
                 </div>
 
                 {/* CTAs */}
-                <div className="mt-7 flex flex-wrap items-center gap-3.5">
+                <div className="mt-7 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
                   <button
                     type="button"
                     onClick={() => openCounsellingModal({ source: 'Hero Book Free Counselling' })}
-                    className="btn-navy btn-shimmer px-7 py-4 text-sm shadow-lg"
+                    className="btn-navy btn-shimmer w-full justify-center px-6 py-3.5 text-sm shadow-lg sm:w-auto sm:px-7 sm:py-4"
                   >
                     {content.hero?.primaryCta || 'Book Free Counselling'}
                     <ArrowRight className="h-4 w-4 text-gold" />
@@ -399,7 +399,7 @@ export default function HomePage() {
                   <button
                     type="button"
                     onClick={() => scrollToSection('#destinations')}
-                    className="btn-outline px-6 py-4 text-sm"
+                    className="btn-outline w-full justify-center px-6 py-3.5 text-sm sm:w-auto sm:py-4"
                   >
                     {content.hero?.secondaryCta || 'Explore Destinations'}
                   </button>
@@ -578,24 +578,30 @@ export default function HomePage() {
                   </div>
 
                   {/* Bottom Full-Width Support Strip */}
-                  <div className="col-span-12 grid grid-cols-3 gap-3 rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-soft">
+                  <div className="col-span-12 grid grid-cols-3 gap-2 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-soft sm:gap-3 sm:p-4">
                     <div>
-                      <p className="font-display text-lg font-extrabold text-royal sm:text-xl">
+                      <p className="font-display text-base font-extrabold text-royal sm:text-xl">
                         35+
                       </p>
-                      <p className="text-[11px] font-medium text-slate-500">Medical Universities</p>
+                      <p className="text-[10px] font-medium text-slate-500 sm:text-[11px]">
+                        Medical Universities
+                      </p>
                     </div>
-                    <div className="border-x border-slate-100 px-3">
-                      <p className="font-display text-lg font-extrabold text-navy sm:text-xl">
+                    <div className="border-x border-slate-100 px-2 sm:px-3">
+                      <p className="font-display text-base font-extrabold text-navy sm:text-xl">
                         5+1 Yrs
                       </p>
-                      <p className="text-[11px] font-medium text-slate-500">Student Support</p>
+                      <p className="text-[10px] font-medium text-slate-500 sm:text-[11px]">
+                        Student Support
+                      </p>
                     </div>
                     <div className="pl-1">
-                      <p className="font-display text-lg font-extrabold text-gold-600 sm:text-xl">
+                      <p className="font-display text-base font-extrabold text-gold-600 sm:text-xl">
                         0%
                       </p>
-                      <p className="text-[11px] font-medium text-slate-500">Donation / Capitation</p>
+                      <p className="text-[10px] font-medium text-slate-500 sm:text-[11px]">
+                        Zero Donation
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -607,7 +613,7 @@ export default function HomePage() {
         {/* SECTION 3: ABOUT KMC EDUTECH */}
         <section id="about" className="relative bg-white/80 py-16 lg:py-24 scroll-mt-20">
           <div className="container-shell relative z-10">
-            <div className="grid items-center gap-12 lg:grid-cols-12">
+            <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
               <motion.div
                 initial={{ opacity: 0, x: -16 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -616,12 +622,12 @@ export default function HomePage() {
                 className="lg:col-span-5"
               >
                 <div className="relative">
-                  <div className="overflow-hidden rounded-3xl border border-slate-200 bg-canvas p-3 shadow-card">
+                  <div className="overflow-hidden rounded-3xl border border-slate-200 bg-canvas p-2.5 shadow-card sm:p-3">
                     <img
                       src="https://kmcedutech.com/wp-content/uploads/2026/05/kmc-consultancy.webp"
                       alt="KMC Edutech international medical education consultancy"
                       loading="lazy"
-                      className="h-80 w-full rounded-2xl object-cover sm:h-[420px]"
+                      className="h-64 w-full rounded-2xl object-cover sm:h-96 lg:h-[420px]"
                     />
                   </div>
                   <div className="mt-4 flex items-center justify-between rounded-2xl bg-navy px-5 py-4 text-white shadow-xl sm:-mt-10 sm:mx-5 sm:relative sm:z-10">
@@ -781,11 +787,11 @@ export default function HomePage() {
               </button>
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-2">
+            <div className="mt-8 flex flex-nowrap gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible sm:pb-0">
               <button
                 type="button"
                 onClick={() => setDestTab('all')}
-                className={`rounded-full px-4 py-2 text-xs font-bold transition ${
+                className={`shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold transition ${
                   destTab === 'all'
                     ? 'bg-gold text-navy shadow-md'
                     : 'border border-white/15 bg-white/5 text-slate-200 hover:border-gold/50'
@@ -798,7 +804,7 @@ export default function HomePage() {
                   key={c.slug}
                   type="button"
                   onClick={() => setDestTab(c.slug)}
-                  className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition ${
+                  className={`inline-flex shrink-0 whitespace-nowrap items-center gap-2 rounded-full px-4 py-2 text-xs font-bold transition ${
                     destTab === c.slug
                       ? 'bg-gold text-navy shadow-md'
                       : 'border border-white/15 bg-white/5 text-slate-200 hover:border-gold/50'
@@ -931,7 +937,7 @@ export default function HomePage() {
                         {selectedDestCountry.introduction}
                       </p>
                     </div>
-                    <div className="flex shrink-0 gap-2">
+                    <div className="flex flex-wrap shrink-0 gap-2 sm:flex-nowrap">
                       <button
                         type="button"
                         onClick={() => setActiveCountryModal(selectedDestCountry)}
@@ -1112,7 +1118,7 @@ export default function HomePage() {
               </button>
             </div>
 
-            <div className="mt-10 grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-10 sm:grid-cols-3 lg:grid-cols-6">
               {ADMISSION_TIMELINE.map((item, idx) => {
                 const isSelected = activeStepIdx === idx;
                 return (
@@ -1346,9 +1352,9 @@ export default function HomePage() {
                     key={`fmge-m-${idx}`}
                     type="button"
                     onClick={() => setZoomFmge(hero)}
-                    className="group relative w-60 shrink-0 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:border-royal/40 hover:shadow-card"
+                    className="group relative w-48 shrink-0 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:border-royal/40 hover:shadow-card sm:w-56 md:w-60"
                   >
-                    <div className="relative h-72 overflow-hidden bg-slate-100">
+                    <div className="relative h-60 overflow-hidden bg-slate-100 sm:h-68 md:h-72">
                       <img
                         src={hero.image}
                         alt={hero.title}
@@ -1378,7 +1384,7 @@ export default function HomePage() {
                   onClick={() => setZoomFmge(hero)}
                   className="group overflow-hidden rounded-2xl border border-slate-200 bg-white text-left shadow-xs transition hover:-translate-y-0.5 hover:border-royal/40 hover:shadow-card"
                 >
-                  <div className="relative h-56 overflow-hidden bg-slate-100">
+                  <div className="relative h-48 overflow-hidden bg-slate-100 sm:h-56">
                     <img
                       src={hero.image}
                       alt={hero.title}
@@ -1468,7 +1474,7 @@ export default function HomePage() {
               </div>
             )}
 
-            <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {testimonials.map((t, idx) => (
                 <button
                   key={t._id || t.name}
@@ -1607,18 +1613,18 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="mt-8 flex flex-wrap justify-center gap-3 px-6">
+              <div className="mt-8 flex flex-col justify-center gap-3 px-4 sm:flex-row sm:flex-wrap sm:px-6">
                 <button
                   type="button"
                   onClick={() => openCounsellingModal({ source: 'Final CTA Banner' })}
-                  className="btn-gold btn-shimmer px-8 py-4 text-sm shadow-lg"
+                  className="btn-gold btn-shimmer w-full justify-center px-6 py-3.5 text-sm shadow-lg sm:w-auto sm:px-8 sm:py-4"
                 >
                   Get Free Counselling
                   <ArrowRight className="h-4 w-4" />
                 </button>
                 <a
                   href={`tel:${content.phone}`}
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-4 text-sm font-semibold text-white transition hover:bg-white/15"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15 sm:w-auto sm:py-4"
                 >
                   <Phone className="h-4 w-4 text-gold" />
                   {content.phone}
@@ -1629,10 +1635,10 @@ export default function HomePage() {
         </section>
 
         {/* SECTION 11: SINGLE CENTRALIZED CONTACT & ENQUIRY FORM */}
-        <section id="contact" className="relative bg-canvas/80 pb-24 pt-14 scroll-mt-24 lg:pb-20">
-          <div className="container-shell relative z-10 grid gap-8 lg:grid-cols-12">
+        <section id="contact" className="relative bg-canvas/80 pb-14 pt-12 scroll-mt-24 sm:pt-14 lg:pb-20">
+          <div className="container-shell relative z-10 grid gap-6 sm:gap-8 lg:grid-cols-12">
             <div className="space-y-6 lg:col-span-5">
-              <div className="card-surface bg-white/95 p-7 space-y-5">
+              <div className="card-surface space-y-5 bg-white/95 p-5 sm:p-7">
                 <div>
                   <span className="text-xs font-bold uppercase tracking-widest text-royal">
                     Get In Touch
@@ -1701,7 +1707,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-7">
-              <div className="card-surface relative overflow-hidden bg-white/95 p-7 sm:p-8">
+              <div className="card-surface relative overflow-hidden bg-white/95 p-5 sm:p-8">
                 <div className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-navy via-royal to-gold" />
                 <EnquiryForm
                   source="Landing Page"

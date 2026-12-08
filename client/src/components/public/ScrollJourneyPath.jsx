@@ -158,7 +158,7 @@ export function ScrollJourneyPath() {
     <div
       ref={wrapperRef}
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 z-[4] overflow-hidden"
+      className="pointer-events-none absolute inset-0 z-[4] overflow-hidden opacity-75 sm:opacity-100"
     >
       <svg
         viewBox={`0 0 ${VB_W} ${VB_H}`}
@@ -208,7 +208,7 @@ export function ScrollJourneyPath() {
           transform: 'translate(-50%, -50%) rotate(22deg)',
         }}
       >
-        <svg viewBox="0 0 80 80" className="h-16 w-16 sm:h-[72px] sm:w-[72px]" fill="none">
+        <svg viewBox="0 0 80 80" className="h-11 w-11 sm:h-14 sm:w-14 lg:h-[72px] lg:w-[72px]" fill="none">
           {/* Soft golden compass halo behind airplane */}
           <circle cx="40" cy="40" r="30" fill="#E09F3E" fillOpacity="0.13" />
 

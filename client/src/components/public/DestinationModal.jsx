@@ -65,7 +65,7 @@ export function DestinationModal({ country, universities = [], onClose, onEnquir
                 <X className="h-5 w-5" />
               </button>
 
-              <div className="absolute bottom-4 left-6 right-6 text-white">
+              <div className="absolute bottom-4 left-4 right-4 text-white sm:left-6 sm:right-6">
                 <span className="inline-block rounded-md bg-gold px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-navy">
                   {universities.length} Featured Universities
                 </span>
@@ -84,7 +84,7 @@ export function DestinationModal({ country, universities = [], onClose, onEnquir
             </div>
 
             {/* Tabs */}
-            <div className="flex border-b border-slate-200 bg-slate-50 px-6">
+            <div className="flex overflow-x-auto border-b border-slate-200 bg-slate-50 px-3 sm:px-6">
               {[
                 ['universities', `Universities (${universities.length})`],
                 ['eligibility', 'Eligibility & Documents'],
@@ -94,7 +94,7 @@ export function DestinationModal({ country, universities = [], onClose, onEnquir
                   key={id}
                   type="button"
                   onClick={() => setTab(id)}
-                  className={`border-b-2 px-4 py-3 text-xs font-bold transition sm:text-sm ${
+                  className={`shrink-0 whitespace-nowrap border-b-2 px-3.5 py-3 text-xs font-bold transition sm:px-4 sm:text-sm ${
                     tab === id
                       ? 'border-royal text-royal'
                       : 'border-transparent text-slate-500 hover:text-navy'
@@ -106,7 +106,7 @@ export function DestinationModal({ country, universities = [], onClose, onEnquir
             </div>
 
             {/* Scrollable Body */}
-            <div className="flex-1 overflow-y-auto p-6 space-y-5">
+            <div className="flex-1 space-y-5 overflow-y-auto p-4 sm:p-6">
               {tab === 'universities' && (
                 <>
                   <p className="text-sm leading-relaxed text-slate-600">{country.introduction}</p>

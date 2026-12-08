@@ -118,7 +118,7 @@ export default function CrmDashboardPage() {
 
         {/* Overdue follow-up banner */}
         {cards.overdueFollowUps > 0 && (
-          <div className="flex items-center justify-between gap-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900">
+          <div className="flex flex-col justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900 sm:flex-row sm:items-center sm:gap-4">
             <div className="flex items-center gap-2.5">
               <AlertTriangle className="h-4 w-4 shrink-0 text-amber-600" />
               <span>
@@ -133,17 +133,17 @@ export default function CrmDashboardPage() {
         )}
 
         {/* 8 Overview Cards */}
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {kpiList.map((k) => {
             const Icon = k.icon;
             return (
-              <div key={k.label} className="card-surface flex items-center justify-between p-5">
-                <div>
-                  <p className="text-xs font-medium text-slate-500">{k.label}</p>
-                  <p className="mt-1 font-display text-2xl font-extrabold text-navy">{k.value}</p>
+              <div key={k.label} className="card-surface flex items-center justify-between gap-2 p-3.5 sm:p-5">
+                <div className="min-w-0">
+                  <p className="truncate text-[11px] font-medium text-slate-500 sm:text-xs">{k.label}</p>
+                  <p className="mt-1 font-display text-xl font-extrabold text-navy sm:text-2xl">{k.value}</p>
                 </div>
-                <div className={`flex h-11 w-11 items-center justify-center rounded-xl ${k.color}`}>
-                  <Icon className="h-5 w-5" />
+                <div className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl sm:h-11 sm:w-11 ${k.color}`}>
+                  <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
                 </div>
               </div>
             );
