@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /CRM
+Disallow: /CRM/
+Disallow: /api/
+
+Sitemap: https://kmcedutech.com/sitemap.xml
