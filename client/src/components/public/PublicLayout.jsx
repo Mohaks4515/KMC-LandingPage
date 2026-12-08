@@ -8,7 +8,7 @@ export function PublicLayout() {
   return (
     <PrivacyModalProvider>
       <CounsellingModalProvider>
-        <div className="flex min-h-screen flex-col overflow-x-hidden bg-canvas">
+        <div className="flex min-h-screen flex-col overflow-x-clip bg-canvas">
           <Navbar />
           <main className="flex-1">
             <Outlet />

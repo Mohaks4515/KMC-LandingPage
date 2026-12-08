@@ -329,17 +329,17 @@ export default function HomePage() {
           </div>
 
           <div className="container-shell relative z-10">
-            <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
               {/* Left Editorial Copy + Interactive Country Quick-Finder */}
               <motion.div
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45 }}
-                className="lg:col-span-6"
+                className="min-w-0 lg:col-span-6"
               >
-                <div className="inline-flex items-center gap-2 rounded-full border border-royal/25 bg-white px-4 py-1.5 text-xs font-bold text-royal shadow-xs">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-                  2026–27 Global Medical Admissions · {content.companyName}
+                <div className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-2xl border border-royal/25 bg-white px-3.5 py-1.5 text-[11px] font-bold text-royal shadow-xs sm:rounded-full sm:px-4 sm:text-xs">
+                  <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500 animate-pulse" />
+                  <span>2026–27 Global Medical Admissions · {content.companyName}</span>
                 </div>
 
                 <h1 className="mt-5 font-display text-[32px] font-extrabold leading-[1.1] tracking-tight text-navy sm:text-5xl lg:text-[54px]">
@@ -462,7 +462,7 @@ export default function HomePage() {
                             Partner Universities
                           </span>
                         </p>
-                        <p className="mt-0.5 truncate text-[11px] text-slate-600">
+                        <p className="mt-0.5 text-[11px] leading-snug text-slate-600 sm:truncate">
                           {heroCountry.durationSummary} · {heroCountry.mediumSummary}
                         </p>
                       </div>
@@ -498,11 +498,11 @@ export default function HomePage() {
                 initial={{ opacity: 0, scale: 0.96 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="lg:col-span-6"
+                className="min-w-0 lg:col-span-6"
               >
                 <div className="grid grid-cols-12 gap-4">
                   {/* Tall Left Campus & Student Photo Tile */}
-                  <div className="col-span-12 sm:col-span-7">
+                  <div className="col-span-12 min-w-0 sm:col-span-7">
                     <div className="group relative h-80 overflow-hidden rounded-3xl border border-slate-200 bg-white p-2 shadow-card sm:h-[420px]">
                       <img
                         src="https://kmcedutech.com/wp-content/uploads/2026/05/students-in-group.webp"
@@ -521,7 +521,7 @@ export default function HomePage() {
                   </div>
 
                   {/* Right Stacked Bento Tiles */}
-                  <div className="col-span-12 flex flex-col gap-4 sm:col-span-5">
+                  <div className="col-span-12 min-w-0 flex flex-col gap-4 sm:col-span-5">
                     {/* FMGE Heroes Mini-Stack Card */}
                     <button
                       type="button"
@@ -619,7 +619,7 @@ export default function HomePage() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.45 }}
-                className="lg:col-span-5"
+                className="min-w-0 lg:col-span-5"
               >
                 <div className="relative">
                   <div className="overflow-hidden rounded-3xl border border-slate-200 bg-canvas p-2.5 shadow-card sm:p-3">
@@ -649,7 +649,7 @@ export default function HomePage() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.45 }}
-                className="lg:col-span-7"
+                className="min-w-0 lg:col-span-7"
               >
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-royal-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-royal">
                   About KMC Edutech
@@ -761,7 +761,7 @@ export default function HomePage() {
         {/* SECTION 5: INTERACTIVE STUDY DESTINATIONS + INLINE UNIVERSITY EXPLORER + MARQUEE */}
         <section
           id="destinations"
-          className="relative bg-[#091E2C]/95 py-16 text-white lg:py-24 scroll-mt-20"
+          className="relative overflow-hidden bg-[#091E2C]/95 py-16 text-white lg:py-24 scroll-mt-20"
         >
           <div className="container-shell relative z-10">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -1169,7 +1169,7 @@ export default function HomePage() {
                 transition={{ duration: 0.2 }}
                 className="mt-6 grid items-center gap-6 rounded-3xl border border-teal-100 bg-white p-6 shadow-card lg:grid-cols-12 lg:p-8"
               >
-                <div className="lg:col-span-6">
+                <div className="min-w-0 lg:col-span-6">
                   <span className="inline-flex rounded-full bg-royal-50 px-3 py-1 text-xs font-bold uppercase tracking-widest text-royal">
                     Stage {activeStep.step} · {activeStep.timeline}
                   </span>
@@ -1178,7 +1178,7 @@ export default function HomePage() {
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">{activeStep.desc}</p>
                 </div>
-                <div className="space-y-2.5 lg:col-span-6">
+                <div className="min-w-0 space-y-2.5 lg:col-span-6">
                   <p className="text-xs font-bold uppercase tracking-wider text-royal">
                     What KMC Handles at This Stage
                   </p>
@@ -1253,7 +1253,7 @@ export default function HomePage() {
 
             {/* Interactive Concerns Switcher */}
             <div className="grid items-center gap-8 rounded-3xl border border-slate-200 bg-white/95 p-6 shadow-card sm:p-10 lg:grid-cols-12">
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-700">
                   <HelpCircle className="h-3.5 w-3.5" /> Common Concerns
                 </span>
@@ -1282,7 +1282,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="lg:col-span-7">
+              <div className="min-w-0 lg:col-span-7">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={activeConcern.label}
@@ -1318,7 +1318,7 @@ export default function HomePage() {
         </section>
 
         {/* OUR FMGE HEROES SHOWCASE */}
-        <section id="fmge-heroes" className="relative bg-white/80 py-16 lg:py-24 scroll-mt-20">
+        <section id="fmge-heroes" className="relative overflow-hidden bg-white/80 py-16 lg:py-24 scroll-mt-20">
           <div className="container-shell relative z-10">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
@@ -1637,7 +1637,7 @@ export default function HomePage() {
         {/* SECTION 11: SINGLE CENTRALIZED CONTACT & ENQUIRY FORM */}
         <section id="contact" className="relative bg-canvas/80 pb-14 pt-12 scroll-mt-24 sm:pt-14 lg:pb-20">
           <div className="container-shell relative z-10 grid gap-6 sm:gap-8 lg:grid-cols-12">
-            <div className="space-y-6 lg:col-span-5">
+            <div className="min-w-0 space-y-6 lg:col-span-5">
               <div className="card-surface space-y-5 bg-white/95 p-5 sm:p-7">
                 <div>
                   <span className="text-xs font-bold uppercase tracking-widest text-royal">
@@ -1706,7 +1706,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <div className="card-surface relative overflow-hidden bg-white/95 p-5 sm:p-8">
                 <div className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-navy via-royal to-gold" />
                 <EnquiryForm
